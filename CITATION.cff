@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use HiBT, please cite this work."
+title: "HiBT: From Hierarchical Concepts to Behavior Trees for Reliable Robot Task Planning"
+type: software
+repository-code: "https://github.com/NEBULIS-Lab/HiBT"
+url: "https://nebulis-lab.github.io/HiBT/"
+authors:
+  - family-names: Wu
+    given-names: Chengyu
+    affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
+  - family-names: Liu
+    given-names: Shuaijun
+    affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
+  - family-names: Chen
+    given-names: Sijia
+    affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
+  - family-names: Duan
+    given-names: Lingjie
+    email: lingjieduan@hkust-gz.edu.cn
+    affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
+  - family-names: Su
+    given-names: Ningxin
+    email: ningxinsu@hkust-gz.edu.cn
+    affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
